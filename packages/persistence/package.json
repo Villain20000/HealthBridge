@@ -40,7 +40,7 @@
   "dependencies": {
     "@healthbridge/auth": "3.2.0",
     "@healthbridge/shared-types": "3.2.0",
-    "mysql2": "^3.24.6"
+    "mysql2": "^3.26.1"
   },
   "devDependencies": {
     "typescript": "^5.4.0"
